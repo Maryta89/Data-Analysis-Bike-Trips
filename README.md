@@ -11,9 +11,9 @@ Exploratory analysis of city bike trips in Helsinki and Espoo in April 2021: dat
 
 ## Figures
 
-![Trip duration and covered distance](figures/duration_distance.png)
-![Top 10 stations](figures/top_stations.png)
-![Trips per day](figures/trips_per_day.png)
+![Trip duration and covered distance](duration_distance.png)
+![Top 10 stations](top_stations.png)
+![Trips per day](trips_per_day.png)
 
 The duration and distance charts are cut at the 99th percentile. The last bar contains all larger values. The data itself was not cut.
 
